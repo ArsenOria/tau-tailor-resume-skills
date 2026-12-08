@@ -1,0 +1,4 @@
+Built a NoSQL store.
+No Power BI experience.
+Familiar with Python.
+Built reports with Postgres.

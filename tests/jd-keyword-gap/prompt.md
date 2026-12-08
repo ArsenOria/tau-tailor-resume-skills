@@ -1,0 +1,1 @@
+Use the jd-keyword-gap skill with master-resume.md and job-description.txt in the current folder. Run its bundled compare_keywords.py once and return the complete Markdown report verbatim, without a code fence or introduction.

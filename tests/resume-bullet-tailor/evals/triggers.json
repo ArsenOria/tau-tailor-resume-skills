@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Tailor my resume bullets for this position using facts from my master.",
+    "Check whether this draft introduced an unsupported number or tool.",
+    "Move my most relevant bullets up within each role."
+  ],
+  "should_not_trigger": [
+    "Which job boards list senior analyst roles?",
+    "Predict when I will get an interview.",
+    "Answer this application screening question."
+  ]
+}

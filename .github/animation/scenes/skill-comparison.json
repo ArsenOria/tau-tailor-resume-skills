@@ -1,0 +1,101 @@
+{
+  "id": "skill-comparison",
+  "title": "Tailor Resume to Job Description",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Tailor my resume for this data analyst role and check the draft against the original.",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "jd-keyword-gap"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "SQL",
+          "right": "Covered",
+          "kind": "good"
+        },
+        {
+          "text": "Python",
+          "right": "Weak",
+          "kind": "warn"
+        }
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "resume-bullet-tailor"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Tableau dashboards for 8 teams",
+          "right": "Matched",
+          "kind": "good"
+        },
+        {
+          "text": "New churn claim: 12%",
+          "right": "Review",
+          "kind": "warn"
+        }
+      ]
+    }
+  ],
+  "left_footer": "You review changes against your master resume.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Pro",
+  "resume": "Example_Analyst_Resume.pdf",
+  "daily_limit": 10,
+  "jobs": [
+    {
+      "title": "Data Analyst",
+      "company": "Stripe",
+      "where": "New York · Remote",
+      "score": 94,
+      "logo": "stripe"
+    },
+    {
+      "title": "Reporting Analyst",
+      "company": "Spotify",
+      "where": "New York · Hybrid",
+      "score": 91,
+      "logo": "spotify"
+    },
+    {
+      "title": "Insights Analyst",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 88,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_ui": {
+    "list": "Tailored resume option on",
+    "list_tag": "LinkedIn Easy Apply"
+  },
+  "right_footer": "Pro and Max can tailor the resume per application.",
+  "evidence": "Left rows summarize examples/keyword-gap.md and examples/resume-audit.md. Right: optional tailored resume and Pro daily cap verified at get-tau.com/linkedin-easy-apply-automation and get-tau.com/pricing, 2026-12-08. Jobs, scores and approvals are fictional.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Tailor Resume to Job Description",
+    "sub": "Find keyword gaps and keep every draft grounded in evidence.",
+    "chips": [
+      "jd-keyword-gap",
+      "resume-bullet-tailor"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

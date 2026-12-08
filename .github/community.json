@@ -1,0 +1,55 @@
+{
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "independent": false,
+  "security": {
+    "mode": "email",
+    "address": "team@get-tau.com"
+  },
+  "python_unittest": true,
+  "project": "Tau - Tailor Resume to Job Description Claude Skills",
+  "sources": [
+    {
+      "name": "Tau",
+      "url": "https://get-tau.com",
+      "role": "Brand name, logo glyph and colors from the site header; product description."
+    },
+    {
+      "name": "Tau pricing",
+      "url": "https://get-tau.com/pricing",
+      "role": "Plan names and daily application limits quoted in the README."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    },
+    {
+      "name": "Simple Icons",
+      "url": "https://simpleicons.org",
+      "role": "CC0 SVG data for the company logos in the preview; the marks belong to their owners and appear only as illustrations."
+    },
+    {
+      "name": "Tau LinkedIn Easy Apply automation",
+      "url": "https://get-tau.com/linkedin-easy-apply-automation",
+      "role": "Optional per-application resume tailoring on Pro and Max, approval flow and Autopilot match thresholds."
+    },
+    {
+      "name": "Harvard Mignone Center for Career Success",
+      "url": "https://careerservices.fas.harvard.edu/resources/hes-create-impactful-resumes-and-cover-letters/",
+      "role": "Resume tailoring, relevant experience and factual bullet language."
+    },
+    {
+      "name": "LinkedIn Help: Prohibited software and extensions",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a1341543",
+      "role": "LinkedIn automation policy and account restriction risk."
+    }
+  ],
+  "release_summary": [
+    "Map job description keywords to exact resume lines.",
+    "Audit reordered and revised resume lines against the same source role."
+  ]
+}

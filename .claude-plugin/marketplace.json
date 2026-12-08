@@ -1,0 +1,14 @@
+{
+  "name": "tau-tailor-resume",
+  "owner": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "tau-tailor-resume",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Find job-description keyword gaps and audit tailored resume bullets against original evidence."
+    }
+  ]
+}

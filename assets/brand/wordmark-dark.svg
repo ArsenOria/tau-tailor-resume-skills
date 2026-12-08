@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="108" viewBox="0 0 540 108" role="img" aria-labelledby="title">
+  <title id="title">Tau</title>
+  <defs>
+    <linearGradient id="tau-g" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="84" y2="0">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.52" stop-color="#6D5DFB"/>
+      <stop offset="1" stop-color="#9333EA"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(150 8) scale(1)">
+    <path d="M8 17H84V30H46V59C46 64 50 68 55 68H59V81H55C43 81 33 71 33 59V30H8Z" fill="url(#tau-g)"/>
+  </g>
+  <text x="252" y="83" fill="#f7f6f2" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-1.5">Tau</text>
+</svg>

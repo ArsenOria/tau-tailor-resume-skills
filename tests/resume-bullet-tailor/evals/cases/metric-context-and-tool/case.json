@@ -1,0 +1,8 @@
+{
+  "script": "skills/resume-bullet-tailor/scripts/verify_resume.py",
+  "args": [
+    "master.md",
+    "draft.md"
+  ],
+  "expected": "expected.md"
+}

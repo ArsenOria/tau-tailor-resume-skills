@@ -1,0 +1,10 @@
+{
+  "name": "tau-tailor-resume",
+  "description": "Find job-description keyword gaps and audit tailored resume bullets against original evidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/tau-tailor-resume-skills"
+}

@@ -1,0 +1,143 @@
+{
+  "brand": "Tau",
+  "brand_url": "https://get-tau.com",
+  "accent": "6d5dfb",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "connected": true,
+  "connection_url": "https://get-tau.com/pricing",
+  "license": "MIT",
+  "install_github": "Run these at the Claude Code prompt. The marketplace adds both skills under one plugin.",
+  "install_update": "Pull the latest commit (or re-download), then refresh the marketplace and rerun the quick start to confirm the output still matches the examples.",
+  "sponsor": "Tau maintains these MIT-licensed skills. You can support the project by starring it or reporting a reproducible example of a missed or misclassified term.",
+  "official_related": true,
+  "keyword": "Tailor Resume to Job Description",
+  "title": "Tau - Tailor Resume to Job Description Claude Skills",
+  "subscription": "Starter ($49/month) supports up to 5 applications a day and 100 a month. Pro ($99/month) supports up to 10 a day and 300 a month and adds an optional tailored resume per application. You can enable Autopilot on Pro or Max to auto-submit LinkedIn Easy Apply applications that meet your minimum match score within your plan limit. Max ($199/month) includes Pro features, supports up to 15 applications a day and adds messages to hiring managers. The 5-day free trial requires a card and allows up to 5 applications a day. You approve each application by default.",
+  "marketplace": {
+    "name": "tau-tailor-resume",
+    "plugin": "tau-tailor-resume",
+    "version": "0.1.0",
+    "author": "Tau (Oria One Inc.)",
+    "description": "Find job-description keyword gaps and audit tailored resume bullets against original evidence.",
+    "github_repo": "ArsenOria/tau-tailor-resume-skills",
+    "published": true
+  },
+  "install_extracted": "Download or clone this repository. Add the repository root as a local marketplace, then install the plugin. See the [example inputs and installed runs](examples/README.md).",
+  "install_package": "For a client supporting individual skill uploads, zip one skill folder with this repository's LICENSE and NOTICE. Keep its SKILL.md, scripts and references together.",
+  "intro": "Map job keywords to your source resume and audit each tailored bullet using open-source Claude skills from",
+  "alt": "Two Claude skills map keywords to resume evidence and flag changed claims. An illustrated Tau Pro workflow shows optional resume tailoring for LinkedIn Easy Apply.",
+  "capabilities": [
+    [
+      "Find required and preferred keywords with source resume lines",
+      true,
+      true
+    ],
+    [
+      "Check proposed resume bullets against the master resume",
+      true,
+      true
+    ],
+    [
+      "Optionally tailor your resume for each LinkedIn Easy Apply application (Pro and Max)",
+      false,
+      true
+    ],
+    [
+      "Submit approved Easy Apply applications from your LinkedIn account",
+      false,
+      true
+    ],
+    [
+      "Auto-submit matching LinkedIn Easy Apply applications (Pro and Max)",
+      false,
+      true
+    ]
+  ],
+  "summary": "You can run both Claude skills independently or alongside a Tau subscription. On Pro and Max, Tau can prepare a tailored resume for each LinkedIn Easy Apply application, using facts already in your resume.",
+  "manual": "Highlight the posting's required and preferred terms. Bring supported achievements to the top of each role and compare each proposed edit with the master resume.",
+  "connection": "The skills read local files. Tau separately connects to your LinkedIn account for job search and applications. The skills have no API or MCP connection to Tau.",
+  "overview": "Start with the posting and a master resume. Identify terms with support in the resume, then prioritize the achievements that matter to the role. Check the draft against the master before using it.\n\n- [JD Keyword Gap](skills/jd-keyword-gap/SKILL.md) reports whether terms from the title, required and preferred sections, and tools have a literal match in the source resume.\n- [Resume Bullet Tailor](skills/resume-bullet-tailor/SKILL.md) guides source-based edits and flags changes to claims, quantities, tools and role headers for review.",
+  "quick_start_heading": "Audit a data analyst resume against a posting",
+  "quick_start": "Run from the repository root with Python 3.9 or newer.\n\n```sh\npython3 skills/jd-keyword-gap/scripts/compare_keywords.py examples/master-resume.md examples/job-description.txt\npython3 skills/resume-bullet-tailor/scripts/verify_resume.py examples/master-resume.md examples/proposed-resume.md\n```\n\nThe [keyword gap report](examples/keyword-gap.md) finds direct evidence for SQL and Tableau. Production Python is weak because the source only mentions tutorials. The [wording audit](examples/resume-audit.md) accepts reordered bullets and flags a percentage used for a different metric, a new tool and quantity, and a result moved to another role.",
+  "installed_audit": "Copy [the master resume](examples/master-resume.md), [posting](examples/job-description.txt) and [proposed resume](examples/proposed-resume.md) to a working folder and open Claude Code there.\n\n> Use the jd-keyword-gap skill with master-resume.md and job-description.txt. Return the complete Markdown report.\n\n> Use the resume-bullet-tailor skill to audit master-resume.md and proposed-resume.md. Return the complete Markdown report.\n\nCompare with the [examples and recorded Claude Code responses](examples/README.md).",
+  "skills": [
+    {
+      "path": "skills/jd-keyword-gap/SKILL.md",
+      "name": "JD Keyword Gap",
+      "ask": "Which required and preferred terms already have evidence in my resume?",
+      "output": "A table of terms, statuses and exact resume lines."
+    },
+    {
+      "path": "skills/resume-bullet-tailor/SKILL.md",
+      "name": "Resume Bullet Tailor",
+      "ask": "Reorder the relevant bullets and check whether my draft adds unsupported claims.",
+      "output": "A source-backed bullet workflow and a line-by-line draft audit."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Map job requirements",
+      "report": "Job description with a title and grouped requirements",
+      "example": "examples/job-description.txt"
+    },
+    {
+      "task": "Trace claims to original evidence",
+      "report": "Master resume as UTF-8 Markdown or text",
+      "example": "examples/master-resume.md"
+    },
+    {
+      "task": "Audit a tailored resume",
+      "report": "Proposed resume in the same role and section structure",
+      "example": "examples/proposed-resume.md"
+    }
+  ],
+  "export_note": "Export text from a PDF or word processor first if needed. Keep the master and draft separate. The scripts use one claim per line and preserve source line numbers.",
+  "csv_workflow": "Run the keyword comparison on your original files. Move supported achievements earlier within the relevant role. Use the wording audit to verify each draft line and manually resolve changed claims. Both skills work without a Tau account.",
+  "connector_workflow": "Tau can attach an optional tailored resume to each LinkedIn Easy Apply application on Pro and Max. It uses facts already in your resume and prioritizes the relevant ones. By default, you approve each application. Autopilot on Pro and Max can submit matches automatically at or above the minimum score you set, within the plan's daily limit. [Tau Easy Apply automation](https://get-tau.com/linkedin-easy-apply-automation)",
+  "connect_steps": "1. Choose a [Tau plan](https://get-tau.com/pricing) and connect your account in Tau.\n2. Provide your resume there and choose the tailoring option on Pro or Max.\n3. Review the matching Easy Apply jobs, or set your Autopilot rules on an eligible plan.\n\nSee the [connection guide](connector/README.md) for what each workflow covers.",
+  "trust": "The Python scripts operate on supplied text files and make no network requests. Keep private resumes out of public issues and examples. **LinkedIn disallows software that automates site activity. Using Tau involves automation and carries a risk that LinkedIn may restrict your account.** [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a1341543)",
+  "limits": "The keyword report supports common English headings and tools. It checks literal evidence, so review compound requirements, duration and proficiency in the source. The draft audit checks wording in the same section and employment context. Review each rephrased claim for meaning, especially a number or tool used with a different outcome or responsibility.",
+  "faq": [
+    {
+      "question": "How do I tailor my resume to a job description?",
+      "answer": "Start with the required qualifications. Match them to specific resume lines, then move the strongest supported achievements earlier within each role. Review edits against the master before applying."
+    },
+    {
+      "question": "What keywords should I add to my resume?",
+      "answer": "Use the employer's terms when they precisely describe your existing work. Treat weak evidence as a prompt to locate supporting details. Leave missing experience out until you can substantiate it."
+    },
+    {
+      "question": "How can I tailor resume bullets with AI?",
+      "answer": "Give the skill your original bullet and the job requirement it should address. Ask for a proposed edit with a source line. Confirm the responsibility, tool and result still mean the same thing."
+    },
+    {
+      "question": "How do I check that a tailored resume kept my facts?",
+      "answer": "Run the wording audit with the master and draft. Inspect every Review row against the original. Double-check qualifiers, dates, and which role and outcome each number describes."
+    },
+    {
+      "question": "Can Tau tailor my resume for each application?",
+      "answer": "Pro and Max offer optional tailoring for LinkedIn Easy Apply applications using facts already in your resume. Tau submits from your LinkedIn account. LinkedIn disallows site automation, so using Tau may lead to account restrictions."
+    }
+  ],
+  "contributing": "When reporting a problem, include a fictional resume and job description, the command you ran, and the expected and actual output. Read the [verification guide](tests/README.md) for the test commands.",
+  "related": [
+    {
+      "name": "Tau LinkedIn Easy Apply Skills",
+      "url": "https://github.com/ArsenOria/tau-linkedin-easy-apply-skills",
+      "why": "Prepare profile facts and answers for application forms."
+    },
+    {
+      "name": "Tau AI Job Match Skills",
+      "url": "https://github.com/ArsenOria/tau-ai-job-match-skills",
+      "why": "Assess a whole role after reviewing the description."
+    },
+    {
+      "name": "Tau LinkedIn Job Search Skills",
+      "url": "https://github.com/ArsenOria/tau-linkedin-job-search-skills",
+      "why": "Find roles to review and organize job-search steps."
+    }
+  ]
+}

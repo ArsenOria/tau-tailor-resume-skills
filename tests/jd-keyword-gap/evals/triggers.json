@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "What keywords am I missing for this data analyst role?",
+    "Compare my resume with the required qualifications and cite evidence.",
+    "Show me which preferred tools from this job description I can actually support."
+  ],
+  "should_not_trigger": [
+    "Write the recruiter a thank-you email.",
+    "Apply to the top three jobs for me.",
+    "Give this opportunity an overall match score."
+  ]
+}

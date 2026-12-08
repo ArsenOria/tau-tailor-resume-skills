@@ -1,0 +1,8 @@
+{
+  "script": "skills/jd-keyword-gap/scripts/compare_keywords.py",
+  "args": [
+    "resume.txt",
+    "job.md"
+  ],
+  "expected": "expected.md"
+}

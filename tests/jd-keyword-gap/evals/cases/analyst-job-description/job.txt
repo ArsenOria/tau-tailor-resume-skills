@@ -1,0 +1,13 @@
+Title: Data Analyst
+
+Required:
+- SQL
+- Tableau
+- Production Python
+
+Preferred:
+- Looker
+- Power BI
+
+Tools:
+- Excel

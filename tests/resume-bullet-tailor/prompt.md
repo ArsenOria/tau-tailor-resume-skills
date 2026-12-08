@@ -1,0 +1,1 @@
+Use the resume-bullet-tailor skill to audit master-resume.md and proposed-resume.md in the current folder. Run its bundled verify_resume.py once and return the complete Markdown audit verbatim, without a code fence or introduction.
